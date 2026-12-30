@@ -1233,12 +1233,14 @@ svg {
   }
 
   .hero-portrait-wrap {
-    justify-content: flex-start;
+    justify-content: center;
     order: -1;
+    width: 100%;
   }
 
   .portrait-card {
-    max-width: 240px;
+    max-width: 260px;
+    margin: 0 auto;
   }
 
   .metrics-strip {
